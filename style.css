@@ -1,0 +1,146 @@
+body {
+    font-family: "Shadows Into Light Two", Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header {
+    position: flex;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+
+.corp_section {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    
+}
+
+.corp {
+    font-size: 4vh;
+    margin: 0;
+    padding: 8px 0px;
+}
+
+.nav_links {
+    display: flex;
+    gap: 7vw;
+    margin-right: 4vw;
+}
+
+.nav_options {
+    text-decoration: none;
+    color:black;
+}
+
+.nav_options:hover {
+    color:blue;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.intro {
+    background-color: aliceblue;
+    padding: 32px 16px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+    font-size: 5vw;
+    margin: 0 0 16px 0;
+}
+
+.description {
+    font-size: 1.5vw;
+    margin: 0;
+}
+
+.pets_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding: 32px 16px;
+    max-width: 2400px;
+    margin: auto;
+}
+
+.pet_card {
+    border: 2px solid rgb(36, 36, 36);
+    border-radius: 16px;
+    padding: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pet_card:hover {
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.7);
+}
+
+.pet_image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.pet_name {
+  margin: 0px 0 8px 0;
+  font-size: 2em;
+}
+
+.pet_description {
+  margin: 0 0 12px 0;
+  font-size: 1.2em;
+  color: grey;
+  font-style: italic;
+}
+
+.pet_info {
+  margin: 4px 0;
+  font-size: 0.9em;
+}
+
+.btn_adopt {
+  margin: 16px 0;
+  padding: 10px 64px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.btn_adopt:hover {
+  background-color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    background-color: aliceblue;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    padding: 16px;
+}
+
+.commitment {
+    font-size: 1.2vw;
+    margin: 0 0 8px 0;
+}
+
+.references {
+    margin: 0;
+}
+
+.sites {
+    text-decoration: none;
+}
